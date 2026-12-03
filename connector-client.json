@@ -1,0 +1,9 @@
+{
+  "client_id": "https://xigma-application.github.io/xigma-application/connector-client.json",
+  "client_name": "Xigma",
+  "client_uri": "https://xigma-application.github.io/xigma-application/",
+  "redirect_uris": ["http://localhost:7810/v1/agent-connectors/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
